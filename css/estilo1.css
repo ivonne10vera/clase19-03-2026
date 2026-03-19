@@ -1,0 +1,158 @@
+@media screen and (width>=400px){
+    body{
+        background-color: aqua;
+    }
+    .contenedor{
+        background-color:azure;
+        padding: 5px;
+        display: grid;
+        grid-gap: 5px;
+        grid-template-columns:1fr 1fr 1fr 1fr ;
+        grid-template-rows:1fr 1fr 5fr 1fr ;
+        grid-template-areas: "titulo titulo titulo titulo"
+                             "menu1 menu1 menu2 menu2"
+                             "contenido1 contenido2 contenido3 contenido4"
+                             "footer footer footer footer";
+    }
+    .titulo{ 
+        background-color: beige;
+        grid-area: titulo;
+    }
+    .menu1{
+        background-color: blueviolet;
+        grid-area: menu1;
+    }
+    .menu2{
+        background-color: beige;
+        grid-area: menu2;
+    }
+    .contenido1{
+        background-color: blue;
+        grid-area: contenido1;
+    }
+    .contenido2{
+        background-color: brown;
+        grid-area: contenido2;
+    }
+    .contenido3{
+        background-color: darkorange;
+        grid-area: contenido3;
+    }
+    .contenido4{
+        background-color: burlywood;
+        grid-area: contenido4;
+    }
+    .footer{
+        background-color: bisque;
+        grid-area: footer;
+    }
+
+}
+@media screen and (width<400px)
+{
+    body{
+        background-color: yellow;
+    }
+    .contenedor{
+        background-color:azure;
+        padding: 5px;
+        display: grid;
+        grid-gap: 5px;
+        grid-template-columns:1fr 1fr  ;
+        grid-template-rows: 1fr 1fr 1fr 4fr 4fr 1fr;
+        grid-template-areas: "titulo titulo "
+                             "menu1 menu1"
+                             "menu2 menu2"
+                             "contenido1 contenido2"
+                             "contenido3 contenido4"
+                             "footer footer";
+    }
+    .titulo{ 
+        background-color: beige;
+        grid-area: titulo;
+    }
+    .menu1{
+        background-color: blueviolet;
+        grid-area: menu1;
+    }
+    .menu2{
+        background-color: beige;
+        grid-area: menu2;
+    }
+    .contenido1{
+        background-color: blue;
+        grid-area: contenido1;
+    }
+    .contenido2{
+        background-color: brown;
+        grid-area: contenido2;
+    }
+    .contenido3{
+        background-color: darkorange;
+        grid-area: contenido3;
+    }
+    .contenido4{
+        background-color: burlywood;
+        grid-area: contenido4;
+    }
+    .footer{
+        background-color: bisque;
+        grid-area: footer;
+    }
+
+}
+@media screen and (width<300px)
+{
+    body{
+        background-color: green;
+    }
+    .contenedor{
+        background-color:azure;
+        padding: 5px;
+        display: grid;
+        grid-gap: 5px;
+        grid-template-columns:1fr ;
+        grid-template-rows: 1fr 1fr 1fr 2fr 2fr 2fr 2fr 1fr;
+        grid-template-areas: "titulo"
+                             "menu1"
+                             "menu2"
+                             "contenido1"
+                             "contenido2"
+                             "contenido3"
+                             "contenido4"
+                             "footer";
+    }
+    .titulo{ 
+        background-color: beige;
+        grid-area: titulo;
+    }
+    .menu1{
+        background-color: blueviolet;
+        grid-area: menu1;
+    }
+    .menu2{
+        background-color: beige;
+        grid-area: menu2;
+    }
+    .contenido1{
+        background-color: blue;
+        grid-area: contenido1;
+    }
+    .contenido2{
+        background-color: brown;
+        grid-area: contenido2;
+    }
+    .contenido3{
+        background-color: darkorange;
+        grid-area: contenido3;
+    }
+    .contenido4{
+        background-color: burlywood;
+        grid-area: contenido4;
+    }
+    .footer{
+        background-color: bisque;
+        grid-area: footer;
+    }
+
+}
